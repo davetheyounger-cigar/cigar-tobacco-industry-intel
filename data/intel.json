@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T18:43:14.464089+00:00",
-  "generated_at": "2026-11-29T18:43:14.464093+00:00",
+  "updated": "2026-11-30T23:26:00.230522+00:00",
+  "generated_at": "2026-11-30T23:26:00.230530+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -12,8 +12,8 @@
   },
   "stats": {
     "accepted_this_run": 4,
-    "rejected_as_irrelevant": 316,
-    "rejected_as_stale": 88,
+    "rejected_as_irrelevant": 232,
+    "rejected_as_stale": 78,
     "total_database_items": 14
   },
   "items": [
@@ -151,15 +151,15 @@
       "automatic": false
     },
     {
-      "id": "auto-drew-estate-introduces-limited-edition-pappy-van-winkle-triplet-sampler-premium-cigar-association-https-news-g",
+      "id": "auto-team-cigar-review-powstanie-san-andr-s-corona-gorda-https-developingpalates-com-reviews-cigar-reviews-team-cig",
       "priority": "low",
       "country": "Global",
-      "stage": "Industry",
-      "source": "Google News Discovery",
-      "title": "Drew Estate Introduces Limited-Edition Pappy Van Winkle Triplet Sampler - Premium Cigar Association",
-      "description": "Drew Estate Introduces Limited-Edition Pappy Van Winkle Triplet Sampler &nbsp;&nbsp; Premium Cigar Association",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KNVF2NndQQl90YmFXdnE3RTRBWTYxUHd4cldYa2g4bmljb1hnV1VUa0d3dVh4dll5MnhkaTNGYnMyc3FlS1UyYnF3Q3YxNEdSSDBUWTNZM3E2ZEhnZEJydmJhODhVNFFkSzZ5S24tZFJpLWJlR2FMbTVRNA?oc=5",
-      "date": "2026-11-23T23:42:40+00:00",
+      "stage": "Curing / fermentation",
+      "source": "Developing Palates",
+      "title": "Team Cigar Review: Powstanie San Andrés Corona Gorda",
+      "description": "The Powstanie San Andrés Corona Gorda is a pleasing and engaging cigar. With a plethora of flavors like barnyard, vanilla, tannin filled nuts, cedar, leather and baking spice, who wouldn't want that in practically anything they taste? I also love the skinnier (46 ring?) format of the cigar. Just the perfect size and smoking time to feel satiated. The post Team Cigar Review: Powstanie San Andrés Corona Gorda appeared first on Developing Palates - Cigar, Beer and Spirit Reviews and Ratings .",
+      "url": "https://developingpalates.com/reviews/cigar-reviews/team-cigar-review-powstanie-san-andres-corona-gorda/",
+      "date": "2026-11-30T14:00:52+00:00",
       "automatic": true,
       "verification": "DISCOVERY — verify important signals against a primary source."
     },
