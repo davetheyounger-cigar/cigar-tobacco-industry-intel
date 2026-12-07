@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T18:44:43.191206+00:00",
-  "generated_at": "2026-12-06T18:44:43.191210+00:00",
+  "updated": "2026-12-07T23:50:51.731386+00:00",
+  "generated_at": "2026-12-07T23:50:51.731392+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -11,10 +11,10 @@
     "verification": "Automatic items are discovery leads, not confirmed intelligence."
   },
   "stats": {
-    "accepted_this_run": 5,
-    "rejected_as_irrelevant": 342,
-    "rejected_as_stale": 94,
-    "total_database_items": 15
+    "accepted_this_run": 4,
+    "rejected_as_irrelevant": 351,
+    "rejected_as_stale": 89,
+    "total_database_items": 14
   },
   "items": [
     {
@@ -149,19 +149,6 @@
       "url": "https://intabaco.gob.do/noticias/intabaco-participa-en-operativos-de-veda-agricola-2026/",
       "date": "2026",
       "automatic": false
-    },
-    {
-      "id": "auto-the-leaf-master-s-ra-ed-saqfelhait-champions-new-world-cigars-premium-cigar-association-https-news-google-com-",
-      "priority": "low",
-      "country": "Global",
-      "stage": "Field / crop",
-      "source": "Google News Discovery",
-      "title": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars - Premium Cigar Association",
-      "description": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars &nbsp;&nbsp; Premium Cigar Association",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpb0JBb2s2WHRBQ29wYlJoWTVsY0dWWDZLeWNrQlIwSWh3enhaMkI3RktmYWdXaE1KYk8xMG9vejVRUFRDcC1YYzlRbktMWUpoalB4bXprc2t2VU50R201eQ?oc=5",
-      "date": "2026-12-01T22:19:56+00:00",
-      "automatic": true,
-      "verification": "DISCOVERY — verify important signals against a primary source."
     },
     {
       "id": "auto-cigar-news-cigar-release-list-november-2026-https-developingpalates-com-news-cigar-news-cigar-news-cigar-relea",
