@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T23:50:51.731386+00:00",
-  "generated_at": "2026-12-07T23:50:51.731392+00:00",
+  "updated": "2026-12-08T21:57:23.257650+00:00",
+  "generated_at": "2026-12-08T21:57:23.257655+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -11,10 +11,10 @@
     "verification": "Automatic items are discovery leads, not confirmed intelligence."
   },
   "stats": {
-    "accepted_this_run": 4,
-    "rejected_as_irrelevant": 351,
+    "accepted_this_run": 3,
+    "rejected_as_irrelevant": 353,
     "rejected_as_stale": 89,
-    "total_database_items": 14
+    "total_database_items": 13
   },
   "items": [
     {
@@ -88,19 +88,6 @@
       "url": "https://intabaco.gob.do/noticias/intabaco-inicia-cosecha-tabacalera-2025-2026-con-siembra-de-mas-de-160-mil-tareas/",
       "date": "2026",
       "automatic": false
-    },
-    {
-      "id": "auto-j-sann-son-bringing-cigar-factory-bar-and-live-entertainment-to-miami-s-wynwood-in-2027-whatnow-https-news-goo",
-      "priority": "medium",
-      "country": "Global",
-      "stage": "Factory",
-      "source": "Google News Discovery",
-      "title": "J.SANN & SON Bringing Cigar Factory, Bar and Live Entertainment to Miami’s Wynwood in 2027 - WhatNow",
-      "description": "J.SANN & SON Bringing Cigar Factory, Bar and Live Entertainment to Miami’s Wynwood in 2027 &nbsp;&nbsp; WhatNow",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1lkenJTbHJ2NG5aSm1hYXZaLU5kaDFUWDBVa0l3eFYxcml1N1A2d0tKOWNyX1VPSkMxal84alpKVkFmM09lUmVrVEhTWWxNb1BRVmd5ZTM1X2FRYS1ycFdhM2ZzLVJGN0RPaUd1Q0dwV3JZLTJrZlJDNzRvNVBMQjVqMnNjdmlLMkVIQ3NpMHBQbFpiS29RaThHZS05by1BclNLVTRJRWhqRUkwTV90eERYZHdtUDlpbjlnS1gtX0Nfd1U?oc=5",
-      "date": "2026-12-03T18:10:29+00:00",
-      "automatic": true,
-      "verification": "DISCOVERY — verify important signals against a primary source."
     },
     {
       "id": "seed-climate",
