@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T00:55:54.735408+00:00",
-  "generated_at": "2026-12-10T00:55:54.735413+00:00",
+  "updated": "2026-12-11T03:33:03.774625+00:00",
+  "generated_at": "2026-12-11T03:33:03.774629+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -11,10 +11,10 @@
     "verification": "Automatic items are discovery leads, not confirmed intelligence."
   },
   "stats": {
-    "accepted_this_run": 3,
-    "rejected_as_irrelevant": 358,
-    "rejected_as_stale": 83,
-    "total_database_items": 13
+    "accepted_this_run": 5,
+    "rejected_as_irrelevant": 353,
+    "rejected_as_stale": 87,
+    "total_database_items": 15
   },
   "items": [
     {
@@ -90,6 +90,19 @@
       "automatic": false
     },
     {
+      "id": "auto-j-sann-son-bringing-cigar-factory-bar-and-live-entertainment-to-miami-s-wynwood-in-2027-whatnow-https-news-goo",
+      "priority": "medium",
+      "country": "Global",
+      "stage": "Factory",
+      "source": "Google News Discovery",
+      "title": "J.SANN & SON Bringing Cigar Factory, Bar and Live Entertainment to Miami’s Wynwood in 2027 - Whatnow",
+      "description": "J.SANN & SON Bringing Cigar Factory, Bar and Live Entertainment to Miami’s Wynwood in 2027 &nbsp;&nbsp; Whatnow",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1lkenJTbHJ2NG5aSm1hYXZaLU5kaDFUWDBVa0l3eFYxcml1N1A2d0tKOWNyX1VPSkMxal84alpKVkFmM09lUmVrVEhTWWxNb1BRVmd5ZTM1X2FRYS1ycFdhM2ZzLVJGN0RPaUd1Q0dwV3JZLTJrZlJDNzRvNVBMQjVqMnNjdmlLMkVIQ3NpMHBQbFpiS29RaThHZS05by1BclNLVTRJRWhqRUkwTV90eERYZHdtUDlpbjlnS1gtX0Nfd1U?oc=5",
+      "date": "2026-12-03T18:10:29+00:00",
+      "automatic": true,
+      "verification": "DISCOVERY — verify important signals against a primary source."
+    },
+    {
       "id": "seed-climate",
       "priority": "medium",
       "country": "Global",
@@ -136,6 +149,19 @@
       "url": "https://intabaco.gob.do/noticias/intabaco-participa-en-operativos-de-veda-agricola-2026/",
       "date": "2026",
       "automatic": false
+    },
+    {
+      "id": "auto-the-leaf-master-s-ra-ed-saqfelhait-champions-new-world-cigars-premium-cigar-association-https-news-google-com-",
+      "priority": "low",
+      "country": "Global",
+      "stage": "Field / crop",
+      "source": "Google News Discovery",
+      "title": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars - Premium Cigar Association",
+      "description": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars &nbsp;&nbsp; Premium Cigar Association",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpb0JBb2s2WHRBQ29wYlJoWTVsY0dWWDZLeWNrQlIwSWh3enhaMkI3RktmYWdXaE1KYk8xMG9vejVRUFRDcC1YYzlRbktMWUpoalB4bXprc2t2VU50R201eQ?oc=5",
+      "date": "2026-12-01T22:19:56+00:00",
+      "automatic": true,
+      "verification": "DISCOVERY — verify important signals against a primary source."
     },
     {
       "id": "auto-cigar-news-cigar-release-list-november-2026-https-developingpalates-com-news-cigar-news-cigar-news-cigar-relea",
