@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T17:34:50.887483+00:00",
-  "generated_at": "2026-12-22T17:34:50.887488+00:00",
+  "updated": "2026-12-23T17:23:30.121851+00:00",
+  "generated_at": "2026-12-23T17:23:30.121856+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -11,10 +11,10 @@
     "verification": "Automatic items are discovery leads, not confirmed intelligence."
   },
   "stats": {
-    "accepted_this_run": 3,
-    "rejected_as_irrelevant": 345,
-    "rejected_as_stale": 82,
-    "total_database_items": 13
+    "accepted_this_run": 4,
+    "rejected_as_irrelevant": 358,
+    "rejected_as_stale": 81,
+    "total_database_items": 14
   },
   "items": [
     {
@@ -149,6 +149,19 @@
       "url": "https://intabaco.gob.do/noticias/intabaco-participa-en-operativos-de-veda-agricola-2026/",
       "date": "2026",
       "automatic": false
+    },
+    {
+      "id": "auto-team-cigar-review-crux-marblehead-maduro-toro-https-developingpalates-com-reviews-cigar-reviews-team-cigar-rev",
+      "priority": "low",
+      "country": "Nicaragua",
+      "stage": "Field / crop",
+      "source": "Developing Palates",
+      "title": "Team Cigar Review: Crux Marblehead Maduro Toro",
+      "description": "I would definitely smoke the Crux Marblehead Maduro Toro again, and I am curious as to the blend. A part of me wants to say it is a Broadleaf wrapper over good Nicaraguan fillers, but the other part of me thought it might have some Dominican traits because of the balance. It’s a filling cigar, while also very smooth. The body and strength go well with the flavors. It’s not “overly maduro” in profile, but balanced. Take back what I said, this is Nicaraguan filler. The post Team Cigar Review: Crux Marblehead Maduro Toro appeared first on Developing Palates - Cigar, Beer and Spirit Reviews and Ra",
+      "url": "https://developingpalates.com/reviews/cigar-reviews/team-cigar-review-crux-marblehead-maduro-toro/",
+      "date": "2026-12-16T14:00:28+00:00",
+      "automatic": true,
+      "verification": "DISCOVERY — verify important signals against a primary source."
     },
     {
       "id": "auto-the-leaf-master-s-ra-ed-saqfelhait-champions-new-world-cigars-premium-cigar-association-https-news-google-com-",
