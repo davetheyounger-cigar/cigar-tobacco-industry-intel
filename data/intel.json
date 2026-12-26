@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T17:15:03.660943+00:00",
-  "generated_at": "2026-12-25T17:15:03.660948+00:00",
+  "updated": "2026-12-26T16:27:36.431582+00:00",
+  "generated_at": "2026-12-26T16:27:36.431585+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -11,10 +11,10 @@
     "verification": "Automatic items are discovery leads, not confirmed intelligence."
   },
   "stats": {
-    "accepted_this_run": 3,
-    "rejected_as_irrelevant": 312,
-    "rejected_as_stale": 70,
-    "total_database_items": 13
+    "accepted_this_run": 1,
+    "rejected_as_irrelevant": 344,
+    "rejected_as_stale": 76,
+    "total_database_items": 11
   },
   "items": [
     {
@@ -147,32 +147,6 @@
       "description": "I would definitely smoke the Crux Marblehead Maduro Toro again, and I am curious as to the blend. A part of me wants to say it is a Broadleaf wrapper over good Nicaraguan fillers, but the other part of me thought it might have some Dominican traits because of the balance. It’s a filling cigar, while also very smooth. The body and strength go well with the flavors. It’s not “overly maduro” in profile, but balanced. Take back what I said, this is Nicaraguan filler. The post Team Cigar Review: Crux Marblehead Maduro Toro appeared first on Developing Palates - Cigar, Beer and Spirit Reviews and Ra",
       "url": "https://developingpalates.com/reviews/cigar-reviews/team-cigar-review-crux-marblehead-maduro-toro/",
       "date": "2026-12-16T14:00:28+00:00",
-      "automatic": true,
-      "verification": "DISCOVERY — verify important signals against a primary source."
-    },
-    {
-      "id": "auto-the-leaf-master-s-ra-ed-saqfelhait-champions-new-world-cigars-premium-cigar-association-https-news-google-com-",
-      "priority": "low",
-      "country": "Global",
-      "stage": "Field / crop",
-      "source": "Google News Discovery",
-      "title": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars - Premium Cigar Association",
-      "description": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars &nbsp;&nbsp; Premium Cigar Association",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpb0JBb2s2WHRBQ29wYlJoWTVsY0dWWDZLeWNrQlIwSWh3enhaMkI3RktmYWdXaE1KYk8xMG9vejVRUFRDcC1YYzlRbktMWUpoalB4bXprc2t2VU50R201eQ?oc=5",
-      "date": "2026-12-01T08:00:00+00:00",
-      "automatic": true,
-      "verification": "DISCOVERY — verify important signals against a primary source."
-    },
-    {
-      "id": "auto-drew-estate-introduces-limited-edition-pappy-van-winkle-triplet-sampler-premium-cigar-association-https-news-g",
-      "priority": "low",
-      "country": "Global",
-      "stage": "Industry",
-      "source": "Google News Discovery",
-      "title": "Drew Estate Introduces Limited-Edition Pappy Van Winkle Triplet Sampler - Premium Cigar Association",
-      "description": "Drew Estate Introduces Limited-Edition Pappy Van Winkle Triplet Sampler &nbsp;&nbsp; Premium Cigar Association",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KNVF2NndQQl90YmFXdnE3RTRBWTYxUHd4cldYa2g4bmljb1hnV1VUa0d3dVh4dll5MnhkaTNGYnMyc3FlS1UyYnF3Q3YxNEdSSDBUWTNZM3E2ZEhnZEJydmJhODhVNFFkSzZ5S24tZFJpLWJlR2FMbTVRNA?oc=5",
-      "date": "2026-11-23T23:42:40+00:00",
       "automatic": true,
       "verification": "DISCOVERY — verify important signals against a primary source."
     }
