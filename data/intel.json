@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T20:50:47.544626+00:00",
-  "generated_at": "2026-12-28T20:50:47.544635+00:00",
+  "updated": "2026-12-29T18:05:24.511554+00:00",
+  "generated_at": "2026-12-29T18:05:24.511559+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -11,10 +11,10 @@
     "verification": "Automatic items are discovery leads, not confirmed intelligence."
   },
   "stats": {
-    "accepted_this_run": 3,
-    "rejected_as_irrelevant": 359,
-    "rejected_as_stale": 75,
-    "total_database_items": 13
+    "accepted_this_run": 2,
+    "rejected_as_irrelevant": 355,
+    "rejected_as_stale": 74,
+    "total_database_items": 12
   },
   "items": [
     {
@@ -147,19 +147,6 @@
       "description": "I would definitely smoke the Crux Marblehead Maduro Toro again, and I am curious as to the blend. A part of me wants to say it is a Broadleaf wrapper over good Nicaraguan fillers, but the other part of me thought it might have some Dominican traits because of the balance. It’s a filling cigar, while also very smooth. The body and strength go well with the flavors. It’s not “overly maduro” in profile, but balanced. Take back what I said, this is Nicaraguan filler. The post Team Cigar Review: Crux Marblehead Maduro Toro appeared first on Developing Palates - Cigar, Beer and Spirit Reviews and Ra",
       "url": "https://developingpalates.com/reviews/cigar-reviews/team-cigar-review-crux-marblehead-maduro-toro/",
       "date": "2026-12-16T14:00:28+00:00",
-      "automatic": true,
-      "verification": "DISCOVERY — verify important signals against a primary source."
-    },
-    {
-      "id": "auto-the-leaf-master-s-ra-ed-saqfelhait-champions-new-world-cigars-premium-cigar-association-https-news-google-com-",
-      "priority": "low",
-      "country": "Global",
-      "stage": "Field / crop",
-      "source": "Google News Discovery",
-      "title": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars - Premium Cigar Association",
-      "description": "The Leaf Master’s Ra’ed Saqfelhait Champions New World Cigars &nbsp;&nbsp; Premium Cigar Association",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpb0JBb2s2WHRBQ29wYlJoWTVsY0dWWDZLeWNrQlIwSWh3enhaMkI3RktmYWdXaE1KYk8xMG9vejVRUFRDcC1YYzlRbktMWUpoalB4bXprc2t2VU50R201eQ?oc=5",
-      "date": "2026-12-01T08:00:00+00:00",
       "automatic": true,
       "verification": "DISCOVERY — verify important signals against a primary source."
     },
