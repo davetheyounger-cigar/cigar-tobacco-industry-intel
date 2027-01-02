@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T18:16:01.709064+00:00",
-  "generated_at": "2027-01-01T18:16:01.709069+00:00",
+  "updated": "2027-01-02T16:55:57.501983+00:00",
+  "generated_at": "2027-01-02T16:55:57.501989+00:00",
   "mode": "github-actions-v15.3",
   "filter": {
     "focus": "premium cigar tobacco supply chain",
@@ -12,8 +12,8 @@
   },
   "stats": {
     "accepted_this_run": 3,
-    "rejected_as_irrelevant": 357,
-    "rejected_as_stale": 74,
+    "rejected_as_irrelevant": 358,
+    "rejected_as_stale": 75,
     "total_database_items": 13
   },
   "items": [
